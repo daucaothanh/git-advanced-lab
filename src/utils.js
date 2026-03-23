@@ -1,3 +1,3 @@
 export function formatMessage(msg) {
-  return `[INFO] ${msg}`;
+  return `[SYSTEM] ${msg}`;
 }
