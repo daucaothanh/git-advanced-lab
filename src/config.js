@@ -1,3 +1,3 @@
 export function getEnv() {
-  return "production";
+  return "production-staging";
 }
